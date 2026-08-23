@@ -1,4 +1,4 @@
-# Hey Wassup? I'm Keshav 👋
+# Hey Wassup? I'm Keshav 👋🏻
 ### Content Creator • Growth/Marketing Analyst • Marketing Strategist
 
 **Turning acquisition, customer and creator data into insights that drive better marketing decisions and growth.**
